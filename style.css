@@ -118,8 +118,14 @@ h1{
         border-radius: 0 15px 15px 0;
     }
 }
+.marketing-size{
+    font-size: 3.5rem;
+}
 
 @media (max-width: 767.9px) {
+    .texth1-gradient{
+        font-size: 2rem;
+    }
     .p-ss-0{
         padding: 0;
     }
@@ -136,7 +142,10 @@ h1{
         border-radius: 0 0 15px 15px;
     }
     .w-md-25{
-        width: 100%;
+        width: 60%;
+    }
+    .marketing-size{
+        font-size: 2.6rem;
     }
 }
 
